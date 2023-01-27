@@ -2,8 +2,8 @@
 
 |Mass of the Dc motor Md=|
 
-|Mass of the Arudino Ma=|
+|Mass of the Aurdino Ma=|
 
-|Massof the Marbles Mm=|
+|Mass of the small sized massaging balls Mm=|
 
 |Density of pvc Sheet=1.38 g/cm3|
