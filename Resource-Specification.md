@@ -1,4 +1,4 @@
- # Motor and Adapter Selection
+ # Motor and Adaptor Selection
 -----------------------------------------
 Material-PVC Sheet
 -----------------------------------------
@@ -29,6 +29,6 @@ Mass of the Dc motor Md=
 Mass of the Aurdino Ma=
 ------------------------------------
 
-Mass of the small sized massaging balls Mm=
+Mass of the small sized Rubber balls Mm=
 ----------------------------------------------
 
