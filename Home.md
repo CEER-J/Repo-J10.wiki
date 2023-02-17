@@ -1,4 +1,4 @@
-Welcome to the Repo-J10 wiki!
+Welcome to the Repo-J10- wiki
 
 Mentored by Team of Engineering Exploration of KLE DR. M S SHESGIRI COLLEGE OF ENGINEERING AND TECHNOLOGY.
 
